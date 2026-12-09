@@ -1,10 +1,8 @@
 <div align="center">
 
-# Hola, soy Luis Fernando Rendón 👋
+<img src="https://raw.githubusercontent.com/luisrendcn/LuisRendcn/main/assets/profile-banner.gif" width="100%" alt="Banner animado en tonos morados con lluvia de código verde, Luis Fernando Rendón" />
 
-### Estudiante de Ingeniería de Sistemas · Desarrollo de software · Ciberseguridad
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Construyo+software+para+resolver+problemas;Exploro+la+ciberseguridad+y+los+sistemas;Aprendo+creando+proyectos+reales" alt="Animación: software, ciberseguridad y proyectos" />
+### Ingeniería de Sistemas · Desarrollo de software · Ciberseguridad
 
 <p>
   <a href="https://github.com/luisrendcn/ProtectKey">ProtectKey</a> ·
@@ -54,6 +52,14 @@ Actualmente estoy profundizando en **automatización de pruebas** y **cibersegur
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=luisrendcn&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark&locale=es" alt="Estadísticas de GitHub" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisrendcn&layout=compact&hide_border=true&theme=github_dark&locale=es" alt="Lenguajes más usados" />
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisrendcn/LuisRendcn/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luisrendcn/LuisRendcn/output/github-contribution-grid-snake.svg" />
+  <img alt="Animación de serpiente recorriendo mi calendario de contribuciones" src="https://raw.githubusercontent.com/luisrendcn/LuisRendcn/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
 </div>
 
