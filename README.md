@@ -92,7 +92,7 @@ Si te interesan el desarrollo de software, la ciberseguridad o los proyectos con
 
 <br /><br />
 
-<img src="https://raw.githubusercontent.com/luisrendcn/LuisRendcn/main/assets/luis-rendon-profile.png" width="260" alt="Retrato de Luis Fernando Rendón enmarcado en morado oscuro y verde" />
+<img src="https://raw.githubusercontent.com/luisrendcn/LuisRendcn/main/assets/luis-rendon-profile.gif" width="260" alt="Retrato de Luis Fernando Rendón con un marco animado en morado oscuro y verde" />
 
 </div>
 
