@@ -32,7 +32,9 @@ jobs:
           python-version: "3.12"
 
       - name: Crear tarjetas de estadísticas y lenguajes
-        run: python scripts/generate_profile_cards.py
+        run: |
+          chmod -R u+rwX dist
+          python scripts/generate_profile_cards.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
