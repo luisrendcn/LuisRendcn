@@ -15,6 +15,9 @@ jobs:
   generar:
     runs-on: ubuntu-latest
     steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
       - name: Generar animaciones
         uses: Platane/snk@v3.3.0
         with:
