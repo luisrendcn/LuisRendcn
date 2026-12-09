@@ -50,8 +50,8 @@ Actualmente estoy profundizando en **automatización de pruebas** y **cibersegur
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=luisrendcn&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark&locale=es" alt="Estadísticas de GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisrendcn&layout=compact&hide_border=true&theme=github_dark&locale=es" alt="Lenguajes más usados" />
+<img height="165" src="https://raw.githubusercontent.com/luisrendcn/LuisRendcn/output/profile-stats.svg" alt="Estadísticas de GitHub" />
+<img height="165" src="https://raw.githubusercontent.com/luisrendcn/LuisRendcn/output/top-languages.svg" alt="Lenguajes más usados" />
 
 <br />
 
@@ -83,3 +83,4 @@ Si te interesan el desarrollo de software, la ciberseguridad o los proyectos con
 <sub>Gracias por visitar mi perfil ✨</sub>
 
 </div>
+
