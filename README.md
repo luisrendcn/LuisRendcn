@@ -29,6 +29,14 @@ Actualmente estoy profundizando en **automatización de pruebas** y **cibersegur
 | [EquiFlow ↗](https://github.com/luisrendcn/equiflow) | Presentación interactiva de una propuesta para fortalecer equipos académicos. |
 | [Ver todos mis proyectos ↗](https://github.com/luisrendcn?tab=repositories) | Aplicaciones, prácticas y proyectos académicos. |
 
+## Así conecto un sistema
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/luisrendcn/LuisRendcn/main/assets/system-flow.svg" width="100%" alt="Diagrama animado de interfaz, API, lógica y datos" />
+
+</div>
+
 ## Tecnologías y herramientas
 
 <div align="center">
